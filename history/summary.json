@@ -4,17 +4,17 @@
     "url": "https://app.opsginsight.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-web-application",
-    "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.77%",
-    "uptimeYear": "99.77%",
-    "time": 228,
-    "timeDay": 256,
-    "timeWeek": 258,
-    "timeMonth": 228,
-    "timeYear": 228,
+    "status": "up",
+    "uptime": "99.76%",
+    "uptimeDay": "99.51%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.76%",
+    "uptimeYear": "99.76%",
+    "time": 230,
+    "timeDay": 278,
+    "timeWeek": 265,
+    "timeMonth": 230,
+    "timeYear": 230,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 8,
@@ -23,7 +23,7 @@
       "2026-11-19": 7,
       "2026-11-25": 15,
       "2026-11-30": 17,
-      "2026-12-08": 1
+      "2026-12-08": 7
     }
   },
   {
@@ -31,17 +31,17 @@
     "url": "https://app.opsginsight.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api",
-    "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.78%",
-    "uptimeYear": "99.78%",
-    "time": 172,
+    "status": "up",
+    "uptime": "99.76%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.76%",
+    "uptimeYear": "99.76%",
+    "time": 173,
     "timeDay": 236,
-    "timeWeek": 222,
-    "timeMonth": 172,
-    "timeYear": 172,
+    "timeWeek": 224,
+    "timeMonth": 173,
+    "timeYear": 173,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 8,
@@ -50,7 +50,7 @@
       "2026-11-19": 7,
       "2026-11-25": 14,
       "2026-11-30": 17,
-      "2026-12-08": 0
+      "2026-12-08": 7
     }
   },
   {
@@ -58,17 +58,17 @@
     "url": "https://app.opsginsight.com/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api-dependencies-readiness",
-    "status": "down",
-    "uptime": "99.79%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.79%",
-    "uptimeYear": "99.79%",
-    "time": 242,
-    "timeDay": 259,
-    "timeWeek": 286,
-    "timeMonth": 242,
-    "timeYear": 242,
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.77%",
+    "uptimeYear": "99.77%",
+    "time": 245,
+    "timeDay": 307,
+    "timeWeek": 299,
+    "timeMonth": 245,
+    "timeYear": 245,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 7,
@@ -76,7 +76,8 @@
       "2026-11-15": 16,
       "2026-11-19": 7,
       "2026-11-25": 14,
-      "2026-11-30": 17
+      "2026-11-30": 17,
+      "2026-12-08": 7
     }
   }
 ]
