@@ -4,17 +4,17 @@
     "url": "https://app.opsginsight.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-web-application",
-    "status": "up",
+    "status": "down",
     "uptime": "99.34%",
-    "uptimeDay": "98.94%",
+    "uptimeDay": "98.90%",
     "uptimeWeek": "98.03%",
     "uptimeMonth": "99.22%",
     "uptimeYear": "99.34%",
-    "time": 210,
-    "timeDay": 130,
-    "timeWeek": 200,
-    "timeMonth": 211,
-    "timeYear": 210,
+    "time": 209,
+    "timeDay": 120,
+    "timeWeek": 198,
+    "timeMonth": 209,
+    "timeYear": 209,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 8,
@@ -36,7 +36,8 @@
       "2026-12-20": 69,
       "2026-12-21": 36,
       "2026-12-22": 25,
-      "2026-12-23": 15
+      "2026-12-23": 15,
+      "2026-12-24": 1
     }
   },
   {
@@ -44,16 +45,16 @@
     "url": "https://app.opsginsight.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "98.97%",
+    "uptimeDay": "98.94%",
     "uptimeWeek": "98.07%",
     "uptimeMonth": "99.23%",
     "uptimeYear": "99.36%",
     "time": 170,
-    "timeDay": 107,
+    "timeDay": 116,
     "timeWeek": 179,
-    "timeMonth": 175,
+    "timeMonth": 174,
     "timeYear": 170,
     "dailyMinutesDown": {
       "2026-11-12": 8,
@@ -76,7 +77,8 @@
       "2026-12-20": 67,
       "2026-12-21": 36,
       "2026-12-22": 24,
-      "2026-12-23": 15
+      "2026-12-23": 15,
+      "2026-12-24": 0
     }
   },
   {
@@ -84,17 +86,17 @@
     "url": "https://app.opsginsight.com/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api-dependencies-readiness",
-    "status": "up",
+    "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "98.99%",
+    "uptimeDay": "98.98%",
     "uptimeWeek": "98.11%",
     "uptimeMonth": "99.25%",
     "uptimeYear": "99.37%",
-    "time": 230,
-    "timeDay": 149,
-    "timeWeek": 231,
-    "timeMonth": 232,
-    "timeYear": 230,
+    "time": 229,
+    "timeDay": 128,
+    "timeWeek": 227,
+    "timeMonth": 230,
+    "timeYear": 229,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 7,
@@ -116,7 +118,8 @@
       "2026-12-20": 66,
       "2026-12-21": 35,
       "2026-12-22": 24,
-      "2026-12-23": 15
+      "2026-12-23": 15,
+      "2026-12-24": 0
     }
   }
 ]
