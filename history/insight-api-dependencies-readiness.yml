@@ -1,7 +1,7 @@
 url: https://app.opsginsight.com/health/ready
-status: up
-code: 200
-responseTime: 152
-lastUpdated: 2026-12-26T23:02:52.040Z
+status: down
+code: 403
+responseTime: 48
+lastUpdated: 2026-12-26T23:07:41.265Z
 startTime: 2026-11-11T22:25:19.659Z
 generator: Upptime <https://github.com/upptime/upptime>
