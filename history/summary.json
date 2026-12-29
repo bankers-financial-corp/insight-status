@@ -4,17 +4,17 @@
     "url": "https://app.opsginsight.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-web-application",
-    "status": "down",
-    "uptime": "99.23%",
-    "uptimeDay": "98.99%",
-    "uptimeWeek": "98.38%",
-    "uptimeMonth": "98.95%",
-    "uptimeYear": "99.23%",
-    "time": 202,
-    "timeDay": 207,
-    "timeWeek": 177,
-    "timeMonth": 197,
-    "timeYear": 202,
+    "status": "up",
+    "uptime": "99.21%",
+    "uptimeDay": "98.00%",
+    "uptimeWeek": "98.24%",
+    "uptimeMonth": "98.92%",
+    "uptimeYear": "99.21%",
+    "time": 201,
+    "timeDay": 187,
+    "timeWeek": 175,
+    "timeMonth": 196,
+    "timeYear": 201,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 8,
@@ -42,7 +42,7 @@
       "2026-12-26": 21,
       "2026-12-27": 15,
       "2026-12-28": 39,
-      "2026-12-29": 1
+      "2026-12-29": 15
     }
   },
   {
@@ -50,17 +50,17 @@
     "url": "https://app.opsginsight.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api",
-    "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "99.04%",
-    "uptimeWeek": "98.42%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "99.25%",
-    "time": 170,
-    "timeDay": 159,
-    "timeWeek": 167,
-    "timeMonth": 174,
-    "timeYear": 170,
+    "status": "up",
+    "uptime": "99.23%",
+    "uptimeDay": "98.04%",
+    "uptimeWeek": "98.28%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "99.23%",
+    "time": 169,
+    "timeDay": 142,
+    "timeWeek": 164,
+    "timeMonth": 173,
+    "timeYear": 169,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 8,
@@ -88,7 +88,7 @@
       "2026-12-26": 21,
       "2026-12-27": 14,
       "2026-12-28": 38,
-      "2026-12-29": 0
+      "2026-12-29": 15
     }
   },
   {
@@ -96,17 +96,17 @@
     "url": "https://app.opsginsight.com/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api-dependencies-readiness",
-    "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "98.46%",
-    "uptimeMonth": "99.00%",
-    "uptimeYear": "99.27%",
-    "time": 224,
-    "timeDay": 248,
-    "timeWeek": 204,
-    "timeMonth": 222,
-    "timeYear": 224,
+    "status": "up",
+    "uptime": "99.25%",
+    "uptimeDay": "98.08%",
+    "uptimeWeek": "98.31%",
+    "uptimeMonth": "98.97%",
+    "uptimeYear": "99.25%",
+    "time": 223,
+    "timeDay": 231,
+    "timeWeek": 202,
+    "timeMonth": 221,
+    "timeYear": 223,
     "dailyMinutesDown": {
       "2026-11-12": 8,
       "2026-11-13": 7,
@@ -134,7 +134,7 @@
       "2026-12-26": 21,
       "2026-12-27": 13,
       "2026-12-28": 36,
-      "2026-12-29": 0
+      "2026-12-29": 14
     }
   }
 ]
