@@ -4,16 +4,16 @@
     "url": "https://app.opsginsight.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-web-application",
-    "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "98.27%",
-    "uptimeWeek": "98.37%",
-    "uptimeMonth": "98.82%",
-    "uptimeYear": "99.17%",
+    "status": "up",
+    "uptime": "99.16%",
+    "uptimeDay": "97.84%",
+    "uptimeWeek": "98.30%",
+    "uptimeMonth": "98.81%",
+    "uptimeYear": "99.16%",
     "time": 201,
-    "timeDay": 227,
-    "timeWeek": 177,
-    "timeMonth": 195,
+    "timeDay": 197,
+    "timeWeek": 175,
+    "timeMonth": 194,
     "timeYear": 201,
     "dailyMinutesDown": {
       "2026-11-12": 8,
@@ -45,7 +45,7 @@
       "2026-12-29": 22,
       "2026-12-30": 19,
       "2026-12-31": 33,
-      "2027-01-01": 1
+      "2027-01-01": 7
     }
   },
   {
@@ -53,16 +53,16 @@
     "url": "https://app.opsginsight.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api",
-    "status": "down",
-    "uptime": "99.19%",
-    "uptimeDay": "98.30%",
-    "uptimeWeek": "98.40%",
-    "uptimeMonth": "98.85%",
-    "uptimeYear": "99.19%",
+    "status": "up",
+    "uptime": "99.18%",
+    "uptimeDay": "97.87%",
+    "uptimeWeek": "98.34%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.18%",
     "time": 168,
-    "timeDay": 185,
-    "timeWeek": 144,
-    "timeMonth": 170,
+    "timeDay": 158,
+    "timeWeek": 141,
+    "timeMonth": 169,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-11-12": 8,
@@ -94,7 +94,7 @@
       "2026-12-29": 22,
       "2026-12-30": 18,
       "2026-12-31": 33,
-      "2027-01-01": 0
+      "2027-01-01": 7
     }
   },
   {
@@ -102,15 +102,15 @@
     "url": "https://app.opsginsight.com/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/app.opsginsight.com.ico",
     "slug": "insight-api-dependencies-readiness",
-    "status": "down",
-    "uptime": "99.20%",
-    "uptimeDay": "98.33%",
-    "uptimeWeek": "98.44%",
-    "uptimeMonth": "98.87%",
-    "uptimeYear": "99.20%",
+    "status": "up",
+    "uptime": "99.19%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "98.38%",
+    "uptimeMonth": "98.86%",
+    "uptimeYear": "99.19%",
     "time": 222,
-    "timeDay": 320,
-    "timeWeek": 200,
+    "timeDay": 306,
+    "timeWeek": 201,
     "timeMonth": 219,
     "timeYear": 222,
     "dailyMinutesDown": {
@@ -143,7 +143,7 @@
       "2026-12-29": 21,
       "2026-12-30": 18,
       "2026-12-31": 33,
-      "2027-01-01": 0
+      "2027-01-01": 6
     }
   }
 ]
